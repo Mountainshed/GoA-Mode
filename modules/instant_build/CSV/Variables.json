@@ -1,0 +1,6 @@
+{
+  "Commands": [
+    {"Command": "Replace", "Id": "DeconstructTimeMultiplier", "Cells": {"Value": "1"}},
+    {"Command": "Replace", "Id": "InProgressDeconstructTime", "Cells": {"Value": "1"}}
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "Commands": [
+    {"Command":"Replace","Id":"DefaultResourceGainSystemFarmingTime","Cells":{"Value":"1"}}
+  ]
+}

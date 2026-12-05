@@ -1,0 +1,10 @@
+{
+  "Commands": [
+    {"Command": "Replace", "Id": "Trash", "Cells": {"Initial Integrity": "2"}},
+    {"Command": "Replace", "Id": "Rubble", "Cells": {"Initial Integrity": "2"}},
+    {"Command": "Replace", "Id": "Food", "Cells": {"Always Degrades": "FALSE"}},
+    {"Command": "Replace", "Id": "RawWater", "Cells": {"Always Degrades": "FALSE"}},
+    {"Command": "Replace", "Id": "Herbs", "Cells": {"Always Degrades": "FALSE"}},
+    {"Command": "Replace", "Id": "Meals", "Cells": {"Always Degrades": "FALSE"}}
+  ]
+}

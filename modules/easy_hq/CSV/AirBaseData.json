@@ -1,0 +1,10 @@
+{
+  "Commands": [
+    {"Command": "Replace", "Id": "1", "Cells": {"Minimum Missions Per Week": "0", "Minimum Success Rate": "0", "Missions Per Week": "18", "Available Shipment Slots": "8"}},
+    {"Command": "Replace", "Id": "2", "Cells": {"Minimum Missions Per Week": "0", "Minimum Success Rate": "0", "Missions Per Week": "18", "Available Shipment Slots": "8"}},
+    {"Command": "Replace", "Id": "3", "Cells": {"Minimum Missions Per Week": "0", "Minimum Success Rate": "0", "Missions Per Week": "18", "Available Shipment Slots": "8"}},
+    {"Command": "Replace", "Id": "4", "Cells": {"Minimum Missions Per Week": "0", "Minimum Success Rate": "0", "Missions Per Week": "18", "Available Shipment Slots": "8"}},
+    {"Command": "Replace", "Id": "5", "Cells": {"Minimum Missions Per Week": "0", "Minimum Success Rate": "0", "Missions Per Week": "18"}},
+    {"Command": "Replace", "Id": "6", "Cells": {"Minimum Missions Per Week": "0", "Minimum Success Rate": "0"}}
+  ]
+}

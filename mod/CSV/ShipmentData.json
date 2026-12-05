@@ -1,0 +1,28 @@
+{
+  "Commands": [
+    {"Command":"Replace","Id":"Fuel","Cells":{"Amount":"90"}},
+    {"Command":"Replace","Id":"Planks","Cells":{"Amount":"300"}},
+    {"Command":"Replace","Id":"RepairParts","Cells":{"Amount":"30"}},
+    {"Command":"Replace","Id":"FoodRations","Cells":{"Amount":"120"}},
+    {"Command":"Replace","Id":"Metal","Cells":{"Amount":"300"}},
+    {"Command":"Replace","Id":"Tarp","Cells":{"Amount":"600"}},
+    {"Command":"Replace","Id":"GunAmmo","Cells":{"Amount":"15000"}},
+    {"Command":"Replace","Id":"AntiAirAmmo","Cells":{"Amount":"3000"}},
+    {"Command":"Replace","Id":"PlaneBombs","Cells":{"Amount":"150"}},
+    {"Command":"Replace","Id":"LuxuryGoods","Cells":{"Amount":"60"}},
+    {"Command":"Replace","Id":"Cement","Cells":{"Amount":"300"}},
+    {"Command":"Replace","Id":"PurifiedWater","Cells":{"Amount":"150"}},
+    {"Command":"Replace","Id":"Sandbags","Cells":{"Amount":"300"}},
+    {"Command":"Replace","Id":"Bricks","Cells":{"Amount":"150"}},
+    {"Command":"Replace","Id":"Machinery","Cells":{"Amount":"60"}},
+    {"Command":"Replace","Id":"SimpleMedicine","Cells":{"Amount":"120"}},
+    {"Command":"Replace","Id":"BeansSeeds","Cells":{"Amount":"90"}},
+    {"Command":"Replace","Id":"TomatoSeeds","Cells":{"Amount":"30"}},
+    {"Command":"Replace","Id":"StrongMedicine","Cells":{"Amount":"30"}},
+    {"Command":"Replace","Id":"MilitaryConstruction","Cells":{"Amount":"60"}},
+    {"Command":"Replace","Id":"Camouflage","Cells":{"Amount":"150"}},
+    {"Command":"Replace","Id":"Intel","Cells":{"Amount":"75"}},
+    {"Command":"Replace","Id":"Electronics","Cells":{"Amount":"30"}},
+    {"Command":"Replace","Id":"Stone","Cells":{"Amount":"300"}}
+  ]
+}

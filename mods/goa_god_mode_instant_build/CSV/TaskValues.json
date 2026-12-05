@@ -1,0 +1,6 @@
+{
+  "Commands": [
+    {"Command":"Replace","Id":"BoxUpInCrate","Cells":{"Value":"1"}},
+    {"Command":"Replace","Id":"ClearRubble","Cells":{"Value":"1"}}
+  ]
+}

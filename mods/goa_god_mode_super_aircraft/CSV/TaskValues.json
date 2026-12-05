@@ -1,0 +1,6 @@
+{
+  "Commands": [
+    {"Command":"Replace","Id":"PaintAirplane","Cells":{"Value":"10"}},
+    {"Command":"Replace","Id":"RepairDisabledAirplane","Cells":{"Value":"10"}}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "Commands": [
+    {"Command":"Replace","Id":"gladiator","Cells":{"Fight Power":"80-100","Bomb Power":"80-100","Recon Power":"80-100","Manoeuvrability":"80-100","Transport Capacity":"80-100","Stealthiness":"90-100"}},
+    {"Command":"Replace","Id":"hurricane","Cells":{"Fight Power":"80-100","Bomb Power":"80-100","Recon Power":"80-100","Manoeuvrability":"80-100","Transport Capacity":"80-100","Stealthiness":"90-100","Victory Points Cost":"0"}},
+    {"Command":"Replace","Id":"spitfire","Cells":{"Fight Power":"80-100","Bomb Power":"80-100","Recon Power":"80-100","Manoeuvrability":"80-100","Transport Capacity":"80-100","Stealthiness":"90-100","Victory Points Cost":"0"}},
+    {"Command":"Replace","Id":"meteor","Cells":{"Fight Power":"80-100","Bomb Power":"80-100","Recon Power":"80-100","Manoeuvrability":"80-100","Transport Capacity":"80-100","Stealthiness":"90-100","Victory Points Cost":"0"}},
+    {"Command":"Replace","Id":"mustangmk1","Cells":{"Fight Power":"80-100","Bomb Power":"80-100","Recon Power":"80-100","Manoeuvrability":"80-100","Transport Capacity":"80-100","Stealthiness":"90-100","Victory Points Cost":"0"}},
+    {"Command":"Replace","Id":"vampire","Cells":{"Fight Power":"80-100","Bomb Power":"80-100","Recon Power":"80-100","Manoeuvrability":"80-100","Transport Capacity":"80-100","Stealthiness":"90-100","Victory Points Cost":"0"}},
+    {"Command":"Replace","Id":"beaufighter","Cells":{"Fight Power":"80-100","Bomb Power":"80-100","Recon Power":"80-100","Manoeuvrability":"80-100","Transport Capacity":"80-100","Stealthiness":"90-100","Victory Points Cost":"0"}},
+    {"Command":"Replace","Id":"typhoon","Cells":{"Fight Power":"80-100","Bomb Power":"80-100","Recon Power":"80-100","Manoeuvrability":"80-100","Transport Capacity":"80-100","Stealthiness":"90-100","Victory Points Cost":"0"}},
+    {"Command":"Replace","Id":"tempest","Cells":{"Fight Power":"80-100","Bomb Power":"80-100","Recon Power":"80-100","Manoeuvrability":"80-100","Transport Capacity":"80-100","Stealthiness":"90-100","Victory Points Cost":"0"}},
+    {"Command":"Replace","Id":"kittyhawk","Cells":{"Fight Power":"80-100","Bomb Power":"80-100","Recon Power":"80-100","Manoeuvrability":"80-100","Transport Capacity":"80-100","Stealthiness":"90-100","Victory Points Cost":"0"}},
+    {"Command":"Replace","Id":"blenheim","Cells":{"Fight Power":"80-100","Bomb Power":"80-100","Recon Power":"80-100","Manoeuvrability":"80-100","Transport Capacity":"80-100","Stealthiness":"90-100","Victory Points Cost":"0"}},
+    {"Command":"Replace","Id":"hampden","Cells":{"Fight Power":"80-100","Bomb Power":"80-100","Recon Power":"80-100","Manoeuvrability":"80-100","Transport Capacity":"80-100","Stealthiness":"90-100","Victory Points Cost":"0"}},
+    {"Command":"Replace","Id":"stirling","Cells":{"Fight Power":"80-100","Bomb Power":"80-100","Recon Power":"80-100","Manoeuvrability":"80-100","Transport Capacity":"80-100","Stealthiness":"90-100","Victory Points Cost":"0"}},
+    {"Command":"Replace","Id":"lancaster","Cells":{"Fight Power":"80-100","Bomb Power":"80-100","Recon Power":"80-100","Manoeuvrability":"80-100","Transport Capacity":"80-100","Stealthiness":"90-100","Victory Points Cost":"0"}},
+    {"Command":"Replace","Id":"b17raf","Cells":{"Fight Power":"80-100","Bomb Power":"80-100","Recon Power":"80-100","Manoeuvrability":"80-100","Transport Capacity":"80-100","Stealthiness":"90-100","Victory Points Cost":"0"}},
+    {"Command":"Replace","Id":"mosquito","Cells":{"Fight Power":"80-100","Bomb Power":"80-100","Recon Power":"80-100","Manoeuvrability":"80-100","Transport Capacity":"80-100","Stealthiness":"90-100","Victory Points Cost":"0"}},
+    {"Command":"Replace","Id":"defiant","Cells":{"Fight Power":"80-100","Bomb Power":"80-100","Recon Power":"80-100","Manoeuvrability":"80-100","Transport Capacity":"80-100","Stealthiness":"90-100","Victory Points Cost":"0"}},
+    {"Command":"Replace","Id":"flamingo","Cells":{"Fight Power":"80-100","Bomb Power":"80-100","Recon Power":"80-100","Manoeuvrability":"80-100","Transport Capacity":"80-100","Stealthiness":"90-100","Victory Points Cost":"0"}},
+    {"Command":"Replace","Id":"lysander","Cells":{"Fight Power":"80-100","Bomb Power":"80-100","Recon Power":"80-100","Manoeuvrability":"80-100","Transport Capacity":"80-100","Stealthiness":"90-100","Victory Points Cost":"0"}}
+  ]
+}

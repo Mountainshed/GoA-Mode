@@ -1,0 +1,61 @@
+[h1]God Mode: Pick Your Cheats[/h1]
+Every feature of God Mode as its own small mod, each with its own switch. Build instantly but still manage supplies and fear raids, or switch everything on. No mod loader, no plugins, no extra downloads.
+
+[h2]How to use it[/h2]
+[olist]
+[*]Back up your saves.
+[*]Press Subscribe to all, or subscribe only to the mods you want.
+[*]Start the game and open Main Menu -> Steam Workshop Mods. If a mod is missing, press the refresh button.
+[*]Tick the mods you want and untick the rest. New mods start switched on.
+[*]Load your save. Save under a new name the first time.
+[*]To change your mind: save, go back to the main menu, change the ticks, and load again.
+[/olist]
+Switches take effect when you load a save, not while playing.
+
+[h2]What each mod does and when to use it[/h2]
+[list]
+[*][b]Instant Building[/b] - construction takes 1 minute of work. Use it if you like planning a base but not waiting for it. Resources and workers are still needed.
+[*][b]Free Building[/b] - no resource costs. Use it for creative building. Build times stay normal, and sites placed earlier keep their old costs.
+[*][b]Fast Economy[/b] - 1 minute crafting and harvesting, 1 of each input, 5x output, crops in a day, 3x shipments. Use it if you want supply lines without the grind.
+[*][b]Big Storage[/b] - 5x stacks and 10x carrying. Use it to cut hauling and storage space. Only new piles get the bigger size.
+[*][b]No Degradation[/b] - goods do not spoil on a floor under a roof, and spoil about 60x slower in the open. Use it to stockpile. Build floors and roofs to get the most from it.
+[*][b]Super Crew[/b] - no morale or energy loss from work, war or raids, faster walking, fast recovery, faster aircraft maintenance, rearming and painting. Use it if managing moods and injuries is not your thing.
+[*][b]Super Aircraft[/b] - free orders, no fuel use, no landing accidents, top mission stats. Use it to grow your squadron without saving up points. Runway tiers and DLC still apply. Missions already offered keep their old fuel need.
+[*][b]Safe Base[/b] - raids are a single fighter, bombs do almost nothing, fires do not spread. Use it for peaceful building. Leave it off for real danger.
+[*][b]Easy HQ[/b] - no weekly quota, more mission offers, 8 shipment slots. Use it to play at your own pace.
+[*][b]Auto Upkeep[/b] - refills morale through the day, heals crew after meals and sleep, repairs aircraft on landing. Use it for a hands-off base. Leave it off if injuries and damage should matter.
+[/list]
+
+[h2]Ready-made combinations[/h2]
+[list]
+[*][b]Builder, still at war[/b] - Instant Building. Supplies, morale, raids and death all stay real.
+[*][b]Relaxed survival[/b] - Instant Building, Big Storage and No Degradation. Less waiting and hauling, same danger.
+[*][b]Creative base[/b] - Instant Building, Free Building, Safe Base and Easy HQ. Design without pressure.
+[*][b]Air war focus[/b] - Super Aircraft, Super Crew, Fast Economy and Auto Upkeep. Less base work, more flying.
+[*][b]Hard war, light paperwork[/b] - Easy HQ and Fast Economy. Raids and losses stay normal.
+[*][b]Full God Mode[/b] - all ten.
+[/list]
+
+[h2]Use them properly[/h2]
+[list]
+[*]Do not use these together with God Mode All In One. It already includes all ten and would override your choices. Switch it off or unsubscribe.
+[*]The ten mods do not conflict with each other, and their order does not matter.
+[*]Other mods that change the same values may win or lose depending on load order. These use load order 210.
+[*]Test a new combination by placing a new wall or ordering an aircraft. Old building sites, crops and missions keep their old values.
+[*]The built-in cheats work alongside them: turn on Options -> Cheats, press the star button, and type help for the full list.
+[*]Always end add_resource_pile with [b]false[/b]. Endless piles that spoil become endless trash.
+[/list]
+
+[h2]Known limits[/h2]
+[list]
+[*]Aircraft repair and refuelling times, training times and a few others are locked by the game.
+[*]Aircraft parked in the open still lose integrity. Park them under a roof or use set_airplane_integrity 100.
+[*]Made for game version 0.14.
+[/list]
+
+[h2]Removing them[/h2]
+[list]
+[*]Undo any console cheats, save, then untick the mods or unsubscribe.
+[*]Game values go back to normal on the next load. Things you already have stay: buildings, goods, oversized piles, extra aircraft, victory points and longer fire protection.
+[*]These mods never change building health, aircraft health or crew health limits, and never change your base rank.
+[/list]

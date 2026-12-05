@@ -1,0 +1,6 @@
+{
+  "Commands": [
+    {"Command": "Replace", "Id": "young_tree", "Cells": {"Min Hours": "24", "Max Hours": "48"}},
+    {"Command": "Replace", "Id": "young_tree_big", "Cells": {"Min Hours": "24", "Max Hours": "48"}}
+  ]
+}

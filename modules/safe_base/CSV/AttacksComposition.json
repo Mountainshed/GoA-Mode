@@ -1,0 +1,29 @@
+{
+  "Commands": [
+    {"Command": "Replace", "Id": "1", "Cells": {"Bombers": "0-0", "Divers": "0-0", "Fighters": "1-1"}},
+    {"Command": "Replace", "Id": "2", "Cells": {"Bombers": "0-0", "Divers": "0-0", "Fighters": "1-1"}},
+    {"Command": "Replace", "Id": "3", "Cells": {"Bombers": "0-0", "Divers": "0-0", "Fighters": "1-1"}},
+    {"Command": "Replace", "Id": "4", "Cells": {"Bombers": "0-0", "Divers": "0-0", "Fighters": "1-1"}},
+    {"Command": "Replace", "Id": "5", "Cells": {"Bombers": "0-0", "Divers": "0-0", "Fighters": "1-1"}},
+    {"Command": "Replace", "Id": "6", "Cells": {"Bombers": "0-0", "Divers": "0-0", "Fighters": "1-1"}},
+    {"Command": "Replace", "Id": "7", "Cells": {"Bombers": "0-0", "Divers": "0-0", "Fighters": "1-1"}},
+    {"Command": "Replace", "Id": "8", "Cells": {"Bombers": "0-0", "Divers": "0-0", "Fighters": "1-1"}},
+    {"Command": "Replace", "Id": "9", "Cells": {"Bombers": "0-0", "Divers": "0-0", "Fighters": "1-1"}},
+    {"Command": "Replace", "Id": "10", "Cells": {"Bombers": "0-0", "Divers": "0-0", "Fighters": "1-1"}},
+    {"Command": "Replace", "Id": "11", "Cells": {"Bombers": "0-0", "Divers": "0-0", "Fighters": "1-1"}},
+    {"Command": "Replace", "Id": "12", "Cells": {"Bombers": "0-0", "Divers": "0-0", "Fighters": "1-1"}},
+    {"Command": "Replace", "Id": "13", "Cells": {"Bombers": "0-0", "Divers": "0-0", "Fighters": "1-1"}},
+    {"Command": "Replace", "Id": "14", "Cells": {"Bombers": "0-0", "Divers": "0-0", "Fighters": "1-1"}},
+    {"Command": "Replace", "Id": "15", "Cells": {"Bombers": "0-0", "Divers": "0-0", "Fighters": "1-1"}},
+    {"Command": "Replace", "Id": "16", "Cells": {"Bombers": "0-0", "Divers": "0-0", "Fighters": "1-1"}},
+    {"Command": "Replace", "Id": "17", "Cells": {"Bombers": "0-0", "Divers": "0-0", "Fighters": "1-1"}},
+    {"Command": "Replace", "Id": "18", "Cells": {"Bombers": "0-0", "Divers": "0-0", "Fighters": "1-1"}},
+    {"Command": "Replace", "Id": "19", "Cells": {"Bombers": "0-0", "Divers": "0-0", "Fighters": "1-1"}},
+    {"Command": "Replace", "Id": "20", "Cells": {"Bombers": "0-0", "Divers": "0-0", "Fighters": "1-1"}},
+    {"Command": "Replace", "Id": "21", "Cells": {"Bombers": "0-0", "Divers": "0-0", "Fighters": "1-1"}},
+    {"Command": "Replace", "Id": "22", "Cells": {"Bombers": "0-0", "Divers": "0-0", "Fighters": "1-1"}},
+    {"Command": "Replace", "Id": "23", "Cells": {"Bombers": "0-0", "Divers": "0-0", "Fighters": "1-1"}},
+    {"Command": "Replace", "Id": "24", "Cells": {"Bombers": "0-0", "Divers": "0-0", "Fighters": "1-1"}},
+    {"Command": "Replace", "Id": "25", "Cells": {"Bombers": "0-0", "Divers": "0-0", "Fighters": "1-1"}}
+  ]
+}

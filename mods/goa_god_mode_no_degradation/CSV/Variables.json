@@ -1,0 +1,6 @@
+{
+  "Commands": [
+    {"Command":"Replace","Id":"NotUnderRoofDegradationPenalty","Cells":{"Value":"-0.98"}},
+    {"Command":"Replace","Id":"NotOnFloorDegradationPenalty","Cells":{"Value":"0"}}
+  ]
+}

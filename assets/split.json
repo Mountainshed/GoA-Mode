@@ -1,0 +1,71 @@
+{
+  "idPrefix": "goa_god_mode_",
+  "author": "Tarkan Rider",
+  "version": "1.0.0",
+  "supportedGameVersions": [
+    "0.14"
+  ],
+  "loadOrder": 210,
+  "modules": {
+    "instant_build": {
+      "name": "God Mode: Instant Building",
+      "caption": "Instant Building",
+      "tagline": "Build in 1 minute"
+    },
+    "free_building": {
+      "name": "God Mode: Free Building",
+      "caption": "Free Building",
+      "tagline": "No resource costs"
+    },
+    "fast_economy": {
+      "name": "God Mode: Fast Economy",
+      "caption": "Fast Economy",
+      "tagline": "Quick crafting, big yields"
+    },
+    "big_storage": {
+      "name": "God Mode: Big Storage",
+      "caption": "Big Storage",
+      "tagline": "Bigger stacks, more carried"
+    },
+    "no_degradation": {
+      "name": "God Mode: No Degradation",
+      "caption": "No Degradation",
+      "tagline": "Goods barely spoil"
+    },
+    "super_crew": {
+      "name": "God Mode: Super Crew",
+      "caption": "Super Crew",
+      "tagline": "Happy, fast, tough crew"
+    },
+    "super_aircraft": {
+      "name": "God Mode: Super Aircraft",
+      "caption": "Super Aircraft",
+      "tagline": "Free planes, no fuel use"
+    },
+    "safe_base": {
+      "name": "God Mode: Safe Base",
+      "caption": "Safe Base",
+      "tagline": "Weak raids, tame fires"
+    },
+    "easy_hq": {
+      "name": "God Mode: Easy HQ",
+      "caption": "Easy HQ",
+      "tagline": "No weekly quotas"
+    },
+    "auto_upkeep": {
+      "name": "God Mode: Auto Upkeep",
+      "caption": "Auto Upkeep",
+      "tagline": "Morale, healing, repairs"
+    },
+    "auto_supplies": {
+      "name": "God Mode: Auto Supplies",
+      "caption": "Auto Supplies",
+      "tagline": "A small supply drop each day"
+    },
+    "easy_rank_up": {
+      "name": "God Mode: Easy Rank-Up",
+      "caption": "Easy Rank-Up",
+      "tagline": "Top rank, permanently"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "Commands": [
+    {"Command":"Replace","Id":"FieldKitchen.Meals","Cells":{"Time To Craft":"1","Output Resource Amount":"25","Input Resource Amount":"1/1"}},
+    {"Command":"Replace","Id":"FieldKitchen.PurifiedWater","Cells":{"Time To Craft":"1","Output Resource Amount":"5","Input Resource Amount":"1"}},
+    {"Command":"Replace","Id":"IndoorKitchen.Meals","Cells":{"Time To Craft":"1","Output Resource Amount":"40","Input Resource Amount":"1/1"}},
+    {"Command":"Replace","Id":"IndoorKitchen.PurifiedWater","Cells":{"Time To Craft":"1","Output Resource Amount":"10","Input Resource Amount":"1"}},
+    {"Command":"Replace","Id":"SawStation.Planks","Cells":{"Time To Craft":"1","Output Resource Amount":"25"}},
+    {"Command":"Replace","Id":"Brickstation.Bricks","Cells":{"Time To Craft":"1","Output Resource Amount":"25","Input Resource Amount":"1/1"}},
+    {"Command":"Replace","Id":"CementMixer.Cement","Cells":{"Time To Craft":"1","Output Resource Amount":"25","Input Resource Amount":"1/1"}},
+    {"Command":"Replace","Id":"MetalworksWorkbench.Metal","Cells":{"Time To Craft":"1","Output Resource Amount":"25"}},
+    {"Command":"Replace","Id":"MetalworksWorkbench.Machinery","Cells":{"Time To Craft":"1","Output Resource Amount":"5","Input Resource Amount":"1"}},
+    {"Command":"Replace","Id":"CanningStation.FoodRations","Cells":{"Time To Craft":"1","Output Resource Amount":"25","Input Resource Amount":"1/1"}},
+    {"Command":"Replace","Id":"CanningStation.GunAmmo","Cells":{"Time To Craft":"1","Output Resource Amount":"1000","Input Resource Amount":"1"}},
+    {"Command":"Replace","Id":"CanningStation.AntiAirAmmo","Cells":{"Time To Craft":"1","Output Resource Amount":"100","Input Resource Amount":"1"}},
+    {"Command":"Replace","Id":"CanningStation.PlaneBombs","Cells":{"Time To Craft":"1","Output Resource Amount":"5","Input Resource Amount":"1"}},
+    {"Command":"Replace","Id":"ElectronicsWorkbench.Electronics","Cells":{"Time To Craft":"1","Output Resource Amount":"5","Input Resource Amount":"1"}},
+    {"Command":"Replace","Id":"ElectronicsWorkbench.RepairParts","Cells":{"Time To Craft":"1","Output Resource Amount":"5","Input Resource Amount":"1/1/1"}},
+    {"Command":"Replace","Id":"TailorStation.Tarp","Cells":{"Time To Craft":"1","Output Resource Amount":"25"}},
+    {"Command":"Replace","Id":"TailorStation.Camouflage","Cells":{"Time To Craft":"1","Output Resource Amount":"5","Input Resource Amount":"1"}},
+    {"Command":"Replace","Id":"EspionageRadio.Intel","Cells":{"Time To Craft":"1","Output Resource Amount":"5"}},
+    {"Command":"Replace","Id":"WaterCooker.PurifiedWater","Cells":{"Time To Craft":"1","Output Resource Amount":"5"}},
+    {"Command":"Replace","Id":"WaterCooker.Fuel","Cells":{"Time To Craft":"1","Output Resource Amount":"10","Input Resource Amount":"1/1"}},
+    {"Command":"Replace","Id":"HerbDryer.SimpleMedicine","Cells":{"Time To Craft":"1","Output Resource Amount":"10","Input Resource Amount":"1"}},
+    {"Command":"Replace","Id":"HerbDryer.LuxuryGoods","Cells":{"Time To Craft":"1","Output Resource Amount":"10","Input Resource Amount":"1"}},
+    {"Command":"Replace","Id":"Distillery.Fuel","Cells":{"Time To Craft":"1","Output Resource Amount":"20","Input Resource Amount":"1/1"}},
+    {"Command":"Replace","Id":"Distillery.LuxuryGoods","Cells":{"Time To Craft":"1","Output Resource Amount":"100","Input Resource Amount":"1/1/1"}},
+    {"Command":"Replace","Id":"Distillery.StrongMedicine","Cells":{"Time To Craft":"1","Output Resource Amount":"5","Input Resource Amount":"1/1"}}
+  ]
+}

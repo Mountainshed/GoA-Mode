@@ -1,0 +1,17 @@
+ID,Dimensions,Build Time,Health,Associated Task,Users Limit,Is Wall Deco,Is Floor Deco,Is Fireproof,Placement Requirement
+KickstarterCustomMonument,2x2x2,1,20,SaluteTheFlag,2,FALSE,FALSE,TRUE,Outdoors
+KickstarterBackerMonument,2x2x2,1,20,SaluteTheFlag,2,FALSE,FALSE,TRUE,Outdoors
+ControlTowerConcrete,3x3x3,1,100,MonitorAirspace,5,FALSE,FALSE,FALSE,Outdoors
+ControlTowerBrick,3x3x3,1,50,MonitorAirspace,3,FALSE,FALSE,FALSE,Outdoors
+ControlTowerMetal,3x3x3,1,20,MonitorAirspace,2,FALSE,FALSE,FALSE,Outdoors
+SmallFuelTank,2x3x4,1,2,None,0,FALSE,FALSE,FALSE,Outdoors
+WaterTower,4x6x4,1,25,None,0,FALSE,FALSE,TRUE,Outdoors
+MetalShelfClosedClothes,1x1x1,1,8,None,0,FALSE,FALSE,FALSE,None
+TableMetal,2x1x1,1,20,None,0,FALSE,FALSE,FALSE,None
+WickerChair,1x1x1,1,5,Chill,1,FALSE,FALSE,FALSE,None
+TableOutdoor,1x1x1,1,5,None,0,FALSE,FALSE,FALSE,None
+MetalShelfClosedFiles,1x1x1,1,5,None,0,FALSE,FALSE,FALSE,None
+BedMetal,1x1x2,1,15,Sleep,1,FALSE,FALSE,FALSE,Indoors
+BedWood,1x1x2,1,15,Sleep,1,FALSE,FALSE,FALSE,Indoors
+ShelfPersonalStuff,1x3x1,1,10,None,0,FALSE,FALSE,FALSE,Indoors
+ShelfFolders,1x3x1,1,10,None,0,FALSE,FALSE,FALSE,Indoors

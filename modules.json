@@ -1,0 +1,16 @@
+{
+  "modules": {
+    "instant_build": true,
+    "free_building": true,
+    "fast_economy": true,
+    "big_storage": true,
+    "no_degradation": true,
+    "super_crew": true,
+    "super_aircraft": true,
+    "safe_base": true,
+    "easy_hq": true,
+    "auto_upkeep": true,
+    "auto_supplies": false,
+    "easy_rank_up": false
+  }
+}

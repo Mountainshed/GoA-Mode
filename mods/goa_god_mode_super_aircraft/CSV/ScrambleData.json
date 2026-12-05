@@ -1,0 +1,7 @@
+{
+  "Commands": [
+    {"Command":"Replace","Id":"Fighter","Cells":{"PlaneHealth":"1","PlanePower":"1","PlaneWinDealDamageMin":"0","PlaneWinDealDamageMax":"0","PlaneLooseDealDamageMin":"0","PlaneLooseDealDamageMax":"0"}},
+    {"Command":"Replace","Id":"Diver","Cells":{"PlaneHealth":"1","PlanePower":"1","PlaneWinDealDamageMin":"0","PlaneWinDealDamageMax":"0","PlaneLooseDealDamageMin":"0","PlaneLooseDealDamageMax":"0"}},
+    {"Command":"Replace","Id":"Bomber","Cells":{"PlaneHealth":"1","PlanePower":"1","PlaneWinDealDamageMin":"0","PlaneWinDealDamageMax":"0","PlaneLooseDealDamageMin":"0","PlaneLooseDealDamageMax":"0"}}
+  ]
+}

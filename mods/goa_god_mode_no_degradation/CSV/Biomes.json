@@ -1,0 +1,23 @@
+{
+  "Commands": [
+    {"Command":"Replace","Id":"0","Cells":{"Degradation Penalty":"0"}},
+    {"Command":"Replace","Id":"1","Cells":{"Degradation Penalty":"0"}},
+    {"Command":"Replace","Id":"2","Cells":{"Degradation Penalty":"0"}},
+    {"Command":"Replace","Id":"3","Cells":{"Degradation Penalty":"0"}},
+    {"Command":"Replace","Id":"4","Cells":{"Degradation Penalty":"0"}},
+    {"Command":"Replace","Id":"5","Cells":{"Degradation Penalty":"0"}},
+    {"Command":"Replace","Id":"6","Cells":{"Degradation Penalty":"0"}},
+    {"Command":"Replace","Id":"7","Cells":{"Degradation Penalty":"0"}},
+    {"Command":"Replace","Id":"8","Cells":{"Degradation Penalty":"0"}},
+    {"Command":"Replace","Id":"9","Cells":{"Degradation Penalty":"0"}},
+    {"Command":"Replace","Id":"10","Cells":{"Degradation Penalty":"0"}},
+    {"Command":"Replace","Id":"11","Cells":{"Degradation Penalty":"0"}},
+    {"Command":"Replace","Id":"12","Cells":{"Degradation Penalty":"0"}},
+    {"Command":"Replace","Id":"14","Cells":{"Degradation Penalty":"0"}},
+    {"Command":"Replace","Id":"19","Cells":{"Degradation Penalty":"0"}},
+    {"Command":"Replace","Id":"20","Cells":{"Degradation Penalty":"0"}},
+    {"Command":"Replace","Id":"21","Cells":{"Degradation Penalty":"0"}},
+    {"Command":"Replace","Id":"22","Cells":{"Degradation Penalty":"0"}},
+    {"Command":"Replace","Id":"23","Cells":{"Degradation Penalty":"0"}}
+  ]
+}

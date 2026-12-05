@@ -1,0 +1,7 @@
+<Project>
+  <!-- Keep build output out of the source folders. -->
+  <PropertyGroup>
+    <BaseOutputPath>$(MSBuildThisFileDirectory)..\..\.build\GoaModTool\bin\</BaseOutputPath>
+    <BaseIntermediateOutputPath>$(MSBuildThisFileDirectory)..\..\.build\GoaModTool\obj\</BaseIntermediateOutputPath>
+  </PropertyGroup>
+</Project>

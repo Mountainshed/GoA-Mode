@@ -1,0 +1,19 @@
+{
+  "Commands": [
+    {"Command":"Replace","Id":"WeakFireSpreadChance","Cells":{"Value":"0"}},
+    {"Command":"Replace","Id":"StrongFireSpreadChance","Cells":{"Value":"0"}},
+    {"Command":"Replace","Id":"FireLifetimeTicks","Cells":{"Value":"1"}},
+    {"Command":"Replace","Id":"FireExtinguishMinutes","Cells":{"Value":"1"}},
+    {"Command":"Replace","Id":"AirplaneFireTickDamagePercentage","Cells":{"Value":"0"}},
+    {"Command":"Replace","Id":"AirplaneFireExtinguishMinutes","Cells":{"Value":"1"}},
+    {"Command":"Replace","Id":"FireproofAfterExtinguishedMinutes","Cells":{"Value":"1440"}},
+    {"Command":"Replace","Id":"CharacterFireTickDamage","Cells":{"Value":"0"}},
+    {"Command":"Replace","Id":"CharacterBurningTimeMinutes","Cells":{"Value":"10"}},
+    {"Command":"Replace","Id":"CharacterFireExtinguishMinutes","Cells":{"Value":"1"}},
+    {"Command":"Replace","Id":"AirplaneExplosionFiresCount","Cells":{"Value":"0"}},
+    {"Command":"Replace","Id":"DiverBombFiresCount","Cells":{"Value":"0-0"}},
+    {"Command":"Replace","Id":"BomberBombFiresCount","Cells":{"Value":"0-0"}},
+    {"Command":"Replace","Id":"DiverBombValue","Cells":{"Value":"1"}},
+    {"Command":"Replace","Id":"BomberBombValue","Cells":{"Value":"1"}}
+  ]
+}

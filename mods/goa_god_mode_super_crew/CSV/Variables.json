@@ -1,0 +1,10 @@
+{
+  "Commands": [
+    {"Command":"Replace","Id":"ExhaustedMovementSpeedMultiplier","Cells":{"Value":"1"}},
+    {"Command":"Replace","Id":"ExhaustedWorkSpeedMultiplier","Cells":{"Value":"1"}},
+    {"Command":"Replace","Id":"CharacterInjurySpeedModifier","Cells":{"Value":"1"}},
+    {"Command":"Replace","Id":"CharacterBleedHoursPerTick","Cells":{"Value":"240"}},
+    {"Command":"Replace","Id":"CharacterAidAmount","Cells":{"Value":"10"}},
+    {"Command":"Replace","Id":"PlaneArmor","Cells":{"Value":"1000"}}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "Commands": [
+    {"Command":"Replace","Id":"MoraleBreakingThreshold","Cells":{"Value":"-100"}},
+    {"Command":"Replace","Id":"AirBaseMoraleGameOverThreshold","Cells":{"Value":"-100"}}
+  ]
+}

@@ -1,0 +1,25 @@
+# Build output
+.build/
+bin/
+obj/
+dist/
+*.zip
+*.dll
+*.exe
+*.pdb
+
+# Left out on purpose
+Images/god-mode-desc.png
+
+# Backups, rollback copies, local settings
+*.bak
+*.orig
+*~
+Saves-backup-*/
+*.goasave
+*.log
+.env
+.env.*
+.claude/settings.local.json
+.vs/
+.vscode/

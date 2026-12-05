@@ -1,0 +1,8 @@
+{
+  "Commands": [
+    {"Command": "Replace", "Id": "PrepareGardeningTile", "Cells": {"Value": "1"}},
+    {"Command": "Replace", "Id": "Plant", "Cells": {"Value": "1"}},
+    {"Command": "Replace", "Id": "Water", "Cells": {"Value": "1"}},
+    {"Command": "Replace", "Id": "HarvestGardeningTile", "Cells": {"Value": "1"}}
+  ]
+}

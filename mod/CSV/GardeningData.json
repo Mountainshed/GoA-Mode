@@ -1,0 +1,8 @@
+{
+  "Commands": [
+    {"Command":"Replace","Id":"grain","Cells":{"Growth":"1","Food":"20","Seeds":"4"}},
+    {"Command":"Replace","Id":"beans","Cells":{"Growth":"1","Food":"30","Seeds":"10"}},
+    {"Command":"Replace","Id":"potato","Cells":{"Growth":"1","Food":"100","Seeds":"6"}},
+    {"Command":"Replace","Id":"tomato","Cells":{"Growth":"1","Food":"25","Seeds":"2"}}
+  ]
+}

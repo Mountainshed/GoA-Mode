@@ -1,0 +1,15 @@
+{
+  "Commands": [
+    {"Command":"Replace","Id":"Wood","Cells":{"Flammable":"FALSE"}},
+    {"Command":"Replace","Id":"Food","Cells":{"Flammable":"FALSE"}},
+    {"Command":"Replace","Id":"Herbs","Cells":{"Flammable":"FALSE"}},
+    {"Command":"Replace","Id":"Planks","Cells":{"Flammable":"FALSE"}},
+    {"Command":"Replace","Id":"Tarp","Cells":{"Flammable":"FALSE"}},
+    {"Command":"Replace","Id":"Fuel","Cells":{"Explosiveness":"0"}},
+    {"Command":"Replace","Id":"Intel","Cells":{"Flammable":"FALSE"}},
+    {"Command":"Replace","Id":"Camouflage","Cells":{"Flammable":"FALSE"}},
+    {"Command":"Replace","Id":"GunAmmo","Cells":{"Explosiveness":"0"}},
+    {"Command":"Replace","Id":"AntiAirAmmo","Cells":{"Explosiveness":"0"}},
+    {"Command":"Replace","Id":"PlaneBombs","Cells":{"Explosiveness":"0"}}
+  ]
+}

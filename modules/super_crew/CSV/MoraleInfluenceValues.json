@@ -1,0 +1,20 @@
+{
+  "Commands": [
+    {"Command": "Replace", "Id": "Stockpile", "Cells": {"Energy": "0"}},
+    {"Command": "Replace", "Id": "Build", "Cells": {"Energy": "0"}},
+    {"Command": "Replace", "Id": "Harvest", "Cells": {"Energy": "0"}},
+    {"Command": "Replace", "Id": "ConsumeLuxuryGoods", "Cells": {"Energy": "0"}},
+    {"Command": "Replace", "Id": "UsePlanningBoard", "Cells": {"Energy": "0"}},
+    {"Command": "Replace", "Id": "Grieve", "Cells": {"Energy": "0"}},
+    {"Command": "Replace", "Id": "Bury", "Cells": {"Mood": "0", "Energy": "0"}},
+    {"Command": "Replace", "Id": "Work", "Cells": {"Energy": "0"}},
+    {"Command": "Replace", "Id": "Train", "Cells": {"Energy": "0"}},
+    {"Command": "Replace", "Id": "Early", "Cells": {"Confidence": "0", "Mood": "0"}},
+    {"Command": "Replace", "Id": "Mid", "Cells": {"Confidence": "0", "Mood": "0", "Energy": "0"}},
+    {"Command": "Replace", "Id": "Late", "Cells": {"Confidence": "0", "Mood": "0", "Energy": "0"}},
+    {"Command": "Replace", "Id": "Living", "Cells": {"Energy": "0"}},
+    {"Command": "Replace", "Id": "MissionCancelled", "Cells": {"Confidence": "0", "Mood": "0"}},
+    {"Command": "Replace", "Id": "WarNews", "Cells": {"Confidence": "0", "Mood": "0"}},
+    {"Command": "Replace", "Id": "BaseAttacked", "Cells": {"Confidence": "0", "Mood": "0", "Energy": "0"}}
+  ]
+}

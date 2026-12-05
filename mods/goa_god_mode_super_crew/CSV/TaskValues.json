@@ -1,0 +1,14 @@
+{
+  "Commands": [
+    {"Command":"Replace","Id":"Eat","Cells":{"Value":"10"}},
+    {"Command":"Replace","Id":"Recover","Cells":{"Value":"30"}},
+    {"Command":"Replace","Id":"AidInjured","Cells":{"Value":"30"}},
+    {"Command":"Replace","Id":"RecoverInSleep","Cells":{"Value":"240"}},
+    {"Command":"Replace","Id":"Bury","Cells":{"Value":"5"}},
+    {"Command":"Replace","Id":"Grieve","Cells":{"Value":"5"}},
+    {"Command":"Replace","Id":"Collapse","Cells":{"Value":"10"}},
+    {"Command":"Replace","Id":"Rage","Cells":{"Value":"5"}},
+    {"Command":"Replace","Id":"UseRadio","Cells":{"Value":"20"}},
+    {"Command":"Replace","Id":"UsePlanningBoard","Cells":{"Value":"20"}}
+  ]
+}

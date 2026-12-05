@@ -1,0 +1,10 @@
+{
+  "Commands": [
+    {"Command":"Replace","Id":"FuelConsumptionPerKilometer","Cells":{"Value":"0"}},
+    {"Command":"Replace","Id":"ScrambleFuelNeeded","Cells":{"Value":"0"}},
+    {"Command":"Replace","Id":"BadLandingDefaultChance","Cells":{"Value":"-100"}},
+    {"Command":"Replace","Id":"MaxVictoryPoints","Cells":{"Value":"999"}},
+    {"Command":"Replace","Id":"AirplanesLimit","Cells":{"Value":"48"}},
+    {"Command":"Replace","Id":"DamageIntegrityPercentageMultiplier","Cells":{"Value":"0"}}
+  ]
+}

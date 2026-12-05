@@ -64,6 +64,10 @@ A module changes only its own cells. The build stops if two modules set the same
 - **Injury thresholds and bleeding amount.** The bleeding amount is also the healing amount.
 - **Runway tier of aircraft.** Big aircraft would be stuck on small strips after removal.
 
+## License
+
+MIT, see [LICENSE](LICENSE). It covers this repository's own code, data files, docs and images only. It does not cover Ground of Aces, its code, art or data (including the built-in values of the 34 rows mentioned above), which belong to Blindflug Studios, nor the .NET, Steam or other tools used to build or run it.
+
 ## Author
 
 Tarkan Rider

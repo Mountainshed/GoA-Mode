@@ -1,8 +1,8 @@
 # Workshop page text
 
-Published with this text on 2026-11-23: https://steamcommunity.com/sharedfiles/filedetails/?id=3845024369
+Published on 2026-11-23; this text went live with update 1.1.0 on 2026-12-20: https://steamcommunity.com/sharedfiles/filedetails/?id=3845024369
 
-The game sends no description when you upload. Paste the block below into the description on the item's Steam page. It describes the default module set; edit it if you switch modules.
+The game sends no description when you upload. Updates to the existing items go through `scripts/WorkshopUploader` (Steam running and signed in): `check` verifies owner and titles, `upload` sends only the files and a change note, `getdesc`/`setdesc` save and send the descriptions. Save the live text with `getdesc` first so edits made on the page are not lost. It describes the default module set; edit it if you switch modules.
 
 **Before you upload:** set `Author` in `assets/config.json`, run `scripts/build.ps1`, and redeploy with `scripts/deploy-local.ps1`, because the game uploads the deployed folder. Upload makes the item **public immediately**. Keep untested items out of this text; they belong in [TEST_CHECKLIST.md](TEST_CHECKLIST.md).
 
@@ -15,7 +15,7 @@ A pure Steam Workshop mod. No mod loader, no plugins, no extra downloads: press 
 [*][b]Instant building[/b] - every building, prop, parking spot and airstrip surface takes 1 minute of work. Someone still has to walk there.
 [*][b]Free building[/b] - no resource costs.
 [*][b]Fast economy[/b] - crafting and harvesting take 1 minute, recipes need 1 of each input and give 5x, crops ripen in a day, shipments are 3x.
-[*][b]Big storage[/b] - stacks are 5x, carrying is 10x.
+[*][b]Big storage[/b] - carrying is 10x. Bigger stacks are paused during the War Effort vote.
 [*][b]No degradation[/b] - goods do not spoil on a floor under a roof, and spoil about 60x slower in the open.
 [*][b]Super crew[/b] - no morale or energy loss from work, war or raids, faster walking, fast recovery, faster aircraft maintenance, rearming and painting, no crew injuries from mission damage.
 [*][b]Super aircraft[/b] - free to order, no fuel use, no landing accidents, top mission stats, no damage in scrambles.
@@ -37,10 +37,11 @@ freeze_time 12 0
 [/code]
 Always end add_resource_pile with [b]false[/b]. Endless piles that spoil become endless trash.
 
-For a full list go to: https://blindflugstudios.github.io/goa-modkit/latest/basics/cheats/
+[b]For a full list go to:[/b] https://blindflugstudios.github.io/goa-modkit/latest/basics/cheats/
 
 [h2]Known limits[/h2]
 [list]
+[*]War Effort vote: please send shipments only from saves without cheats or mods, so the community vote stays fair. This mod leaves stack sizes and transport capacity normal until the vote ends on 17 February 2027.
 [*]Aircraft repair and refuelling times, training times and a few others are locked by the game.
 [*]Aircraft parked in the open still lose integrity. Park them under a roof or use set_airplane_integrity 100.
 [*]Goods under a roof but without a floor spoil at the normal rate, and old perishable piles keep spoiling indoors.
@@ -49,7 +50,7 @@ For a full list go to: https://blindflugstudios.github.io/goa-modkit/latest/basi
 [/list]
 
 [h2]Compatibility[/h2]
-Made for game version 0.14. Uses table commands that change single values, so it mixes with other mods unless both change the same value. The mod that loads last wins; this one has load order 200. A few rows had to be written whole (16 buildings and 18 cost rows, because of game limits). No game files are replaced.
+Made for game versions 0.14 and 0.15. Uses table commands that change single values, so it mixes with other mods unless both change the same value. The mod that loads last wins; this one has load order 200. A few rows had to be written whole (22 buildings and 24 cost rows, because of game limits). No game files are replaced.
 
 [h2]Save safety[/h2]
 [list]

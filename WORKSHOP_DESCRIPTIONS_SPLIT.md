@@ -36,6 +36,7 @@ For a full list go to: https://blindflugstudios.github.io/goa-modkit/latest/basi
 
 [h2]Known limits[/h2]
 [list]
+[*]War Effort vote: please send shipments only from saves without cheats or mods, so the community vote stays fair.
 [*]A worker still has to reach the site.
 [*]Sites already being worked on may keep their old time.
 [*]Switching it on or off takes effect when you next load a save.
@@ -43,7 +44,7 @@ For a full list go to: https://blindflugstudios.github.io/goa-modkit/latest/basi
 [/list]
 
 [h2]Compatibility[/h2]
-Made for game version 0.14. Uses table commands that change single values, so it mixes with other mods unless both change the same value. The mod that loads last wins; this one has load order 210. A few rows had to be written whole (16 buildings, because of game limits). No game files are replaced.
+Made for game versions 0.14 and 0.15. Uses table commands that change single values, so it mixes with other mods unless both change the same value. The mod that loads last wins; this one has load order 210. A few rows had to be written whole (22 buildings, because of game limits). No game files are replaced.
 
 [h2]Save safety[/h2]
 [list]
@@ -78,6 +79,7 @@ For a full list go to: https://blindflugstudios.github.io/goa-modkit/latest/basi
 
 [h2]Known limits[/h2]
 [list]
+[*]War Effort vote: please send shipments only from saves without cheats or mods, so the community vote stays fair.
 [*]Building sites placed before you subscribed keep their old costs.
 [*]Deconstructing gives little or nothing back while this is on.
 [*]Switching it on or off takes effect when you next load a save.
@@ -85,7 +87,7 @@ For a full list go to: https://blindflugstudios.github.io/goa-modkit/latest/basi
 [/list]
 
 [h2]Compatibility[/h2]
-Made for game version 0.14. Uses table commands that change single values, so it mixes with other mods unless both change the same value. The mod that loads last wins; this one has load order 210. A few rows had to be written whole (18 cost rows, because of game limits). No game files are replaced.
+Made for game versions 0.14 and 0.15. Uses table commands that change single values, so it mixes with other mods unless both change the same value. The mod that loads last wins; this one has load order 210. A few rows had to be written whole (24 cost rows, because of game limits). No game files are replaced.
 
 [h2]Save safety[/h2]
 [list]
@@ -125,6 +127,7 @@ For a full list go to: https://blindflugstudios.github.io/goa-modkit/latest/basi
 
 [h2]Known limits[/h2]
 [list]
+[*]War Effort vote: please send shipments only from saves without cheats or mods, so the community vote stays fair.
 [*]Trees, rocks and pits already on the map keep what they hold; only new ones are richer.
 [*]Crops planted before you subscribed keep their old growth time and yield.
 [*]Switching it on or off takes effect when you next load a save.
@@ -132,7 +135,7 @@ For a full list go to: https://blindflugstudios.github.io/goa-modkit/latest/basi
 [/list]
 
 [h2]Compatibility[/h2]
-Made for game version 0.14. Uses table commands that change single values, so it mixes with other mods unless both change the same value. The mod that loads last wins; this one has load order 210. No game files are replaced.
+Made for game versions 0.14 and 0.15. Uses table commands that change single values, so it mixes with other mods unless both change the same value. The mod that loads last wins; this one has load order 210. No game files are replaced.
 
 [h2]Save safety[/h2]
 [list]
@@ -152,8 +155,8 @@ One feature of God Mode as its own mod, with its own switch in Main Menu -> Mods
 
 [h2]What it does[/h2]
 [list]
-[*][b]Stacks[/b] - every resource pile holds 5x.
 [*][b]Carrying[/b] - crew carry 10x.
+[*][b]Stacks[/b] - 5x stacks are paused during the War Effort vote, so shipments stay fair. They return after 17 February 2027.
 [/list]
 
 [h2]Pair it with the built-in cheats[/h2]
@@ -168,13 +171,14 @@ For a full list, type help in the cheat console.
 
 [h2]Known limits[/h2]
 [list]
-[*]Piles made before you subscribed keep their old size.
+[*]War Effort vote: please send shipments only from saves without cheats or mods, so the community vote stays fair.
+[*]Piles made with an earlier version keep their larger size.
 [*]Switching it on or off takes effect when you next load a save.
 [*]Do not use it together with God Mode All In One, which already includes it.
 [/list]
 
 [h2]Compatibility[/h2]
-Made for game version 0.14. Uses table commands that change single values, so it mixes with other mods unless both change the same value. The mod that loads last wins; this one has load order 210. No game files are replaced.
+Made for game versions 0.14 and 0.15. Uses table commands that change single values, so it mixes with other mods unless both change the same value. The mod that loads last wins; this one has load order 210. No game files are replaced.
 
 [h2]Save safety[/h2]
 [list]
@@ -209,6 +213,7 @@ For a full list, type help in the cheat console.
 
 [h2]Known limits[/h2]
 [list]
+[*]War Effort vote: please send shipments only from saves without cheats or mods, so the community vote stays fair.
 [*]Goods under a roof but without a floor spoil at the normal rate, and old perishable piles keep spoiling indoors.
 [*]Aircraft parked in the open still lose integrity. Park them under a roof or use set_airplane_integrity 100.
 [*]Trash that was already lying in an open-air storage decays very slowly. New trash decays at about the normal rate.
@@ -217,7 +222,7 @@ For a full list, type help in the cheat console.
 [/list]
 
 [h2]Compatibility[/h2]
-Made for game version 0.14. Uses table commands that change single values, so it mixes with other mods unless both change the same value. The mod that loads last wins; this one has load order 210. No game files are replaced.
+Made for game versions 0.14 and 0.15. Uses table commands that change single values, so it mixes with other mods unless both change the same value. The mod that loads last wins; this one has load order 210. No game files are replaced.
 
 [h2]Save safety[/h2]
 [list]
@@ -256,6 +261,7 @@ For a full list, type help in the cheat console.
 
 [h2]Known limits[/h2]
 [list]
+[*]War Effort vote: please send shipments only from saves without cheats or mods, so the community vote stays fair.
 [*]Aircraft repair and refuelling times, training times and a few others are locked by the game.
 [*]Crew can still be hurt by bombs, fire and accidents.
 [*]Walking speed is capped by the game.
@@ -264,7 +270,7 @@ For a full list, type help in the cheat console.
 [/list]
 
 [h2]Compatibility[/h2]
-Made for game version 0.14. Uses table commands that change single values, so it mixes with other mods unless both change the same value. The mod that loads last wins; this one has load order 210. No game files are replaced.
+Made for game versions 0.14 and 0.15. Uses table commands that change single values, so it mixes with other mods unless both change the same value. The mod that loads last wins; this one has load order 210. No game files are replaced.
 
 [h2]Save safety[/h2]
 [list]
@@ -303,6 +309,7 @@ For a full list, type help in the cheat console.
 
 [h2]Known limits[/h2]
 [list]
+[*]War Effort vote: please send shipments only from saves without cheats or mods, so the community vote stays fair.
 [*]Missions already offered keep their old fuel need.
 [*]Aircraft can still be damaged on missions.
 [*]Aircraft repair and refuelling times are locked by the game.
@@ -312,7 +319,7 @@ For a full list, type help in the cheat console.
 [/list]
 
 [h2]Compatibility[/h2]
-Made for game version 0.14. Uses table commands that change single values, so it mixes with other mods unless both change the same value. The mod that loads last wins; this one has load order 210. No game files are replaced.
+Made for game versions 0.14 and 0.15. Uses table commands that change single values, so it mixes with other mods unless both change the same value. The mod that loads last wins; this one has load order 210. No game files are replaced.
 
 [h2]Save safety[/h2]
 [list]
@@ -350,13 +357,14 @@ For a full list, type help in the cheat console.
 
 [h2]Known limits[/h2]
 [list]
+[*]War Effort vote: please send shipments only from saves without cheats or mods, so the community vote stays fair.
 [*]Raids still happen. Use change_attack_severity_parameter 0 for none at all.
 [*]Switching it on or off takes effect when you next load a save.
 [*]Do not use it together with God Mode All In One, which already includes it.
 [/list]
 
 [h2]Compatibility[/h2]
-Made for game version 0.14. Uses table commands that change single values, so it mixes with other mods unless both change the same value. The mod that loads last wins; this one has load order 210. No game files are replaced.
+Made for game versions 0.14 and 0.15. Uses table commands that change single values, so it mixes with other mods unless both change the same value. The mod that loads last wins; this one has load order 210. No game files are replaced.
 
 [h2]Save safety[/h2]
 [list]
@@ -393,13 +401,14 @@ For a full list, type help in the cheat console.
 
 [h2]Known limits[/h2]
 [list]
+[*]War Effort vote: please send shipments only from saves without cheats or mods, so the community vote stays fair.
 [*]The shipment slots apply from your next rank-up.
 [*]Switching it on or off takes effect when you next load a save.
 [*]Do not use it together with God Mode All In One, which already includes it.
 [/list]
 
 [h2]Compatibility[/h2]
-Made for game version 0.14. Uses table commands that change single values, so it mixes with other mods unless both change the same value. The mod that loads last wins; this one has load order 210. No game files are replaced.
+Made for game versions 0.14 and 0.15. Uses table commands that change single values, so it mixes with other mods unless both change the same value. The mod that loads last wins; this one has load order 210. No game files are replaced.
 
 [h2]Save safety[/h2]
 [list]
@@ -437,6 +446,7 @@ For a full list, type help in the cheat console.
 
 [h2]Known limits[/h2]
 [list]
+[*]War Effort vote: please send shipments only from saves without cheats or mods, so the community vote stays fair.
 [*]Integrity and fuel are not refilled. Use set_airplane_integrity 100 and set_airplane_fuel 100.
 [*]Aircraft that are written off are left alone.
 [*]Switching it on or off takes effect when you next load a save.
@@ -444,7 +454,7 @@ For a full list, type help in the cheat console.
 [/list]
 
 [h2]Compatibility[/h2]
-Made for game version 0.14. Uses one script and changes no game tables, so it mixes with other mods. No game files are replaced.
+Made for game versions 0.14 and 0.15. Uses one script and changes no game tables, so it mixes with other mods. No game files are replaced.
 
 [h2]Save safety[/h2]
 [list]

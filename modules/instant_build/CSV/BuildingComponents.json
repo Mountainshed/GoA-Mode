@@ -215,6 +215,12 @@
     {"Command":"Replace","Id":"ControlTowerBrick","Cells":{"Build Time":"1"}},
     {"Command":"Replace","Id":"ControlTowerConcrete","Cells":{"Build Time":"1"}},
     {"Command":"Replace","Id":"KickstarterBackerMonument","Cells":{"Build Time":"1"}},
-    {"Command":"Replace","Id":"KickstarterCustomMonument","Cells":{"Build Time":"1"}}
+    {"Command":"Replace","Id":"KickstarterCustomMonument","Cells":{"Build Time":"1"}},
+    {"Command":"Replace","Id":"WarEffortFlagpole","Cells":{"Build Time":"1"}},
+    {"Command":"Replace","Id":"LampWallOutside","Cells":{"Build Time":"1"}},
+    {"Command":"Replace","Id":"LampWallInside","Cells":{"Build Time":"1"}},
+    {"Command":"Replace","Id":"LampFloor","Cells":{"Build Time":"1"}},
+    {"Command":"Replace","Id":"LampTable","Cells":{"Build Time":"1"}},
+    {"Command":"Replace","Id":"LampRepair","Cells":{"Build Time":"1"}}
   ]
 }

@@ -2,7 +2,7 @@
 
 A pure Steam Workshop mod by Tarkan Rider: table commands and one Python script, no loader.
 
-> **Unofficial.** A fan-made mod for Ground of Aces. It is not made, endorsed or supported by Blindflug Studios. The game's code and art are not included. The only game content in this repository is the built-in values of 34 table rows that the mod format requires to be written whole.
+> **Unofficial.** A fan-made mod for Ground of Aces. It is not made, endorsed or supported by Blindflug Studios. The game's code and art are not included. The only game content in this repository is the built-in values of 46 table rows that the mod format requires to be written whole.
 
 ## Install, remove, warnings
 
@@ -10,7 +10,7 @@ A pure Steam Workshop mod by Tarkan Rider: table commands and one Python script,
 - **By hand:** copy `mod/` (all-in-one) or any folder in `mods/` into `%USERPROFILE%\AppData\LocalLow\Blindflug Studios\<product name>\Mods`, then press Refresh in the Mods window. The product name is in the game's `GroundOfAces_Data\app.info`; `scripts/deploy-local.ps1` finds it for you.
 - **Remove:** undo any console cheats, save, then switch the mod off or unsubscribe. With the scripts: `scripts\deploy-local.ps1 -Remove` (or `-Split -Remove`).
 - **Back up your saves first.** Game values return to normal when the mod is off, but things built or gained while it was on stay in the save (see the Modules table).
-- **Requires** Ground of Aces 0.14. Don't use the all-in-one together with the separate mods.
+- **Made for** Ground of Aces 0.14 and 0.15. Don't use the all-in-one together with the separate mods.
 
 Published 2026-11-23 as version 1.0.0: https://steamcommunity.com/sharedfiles/filedetails/?id=3845024369
 
@@ -35,7 +35,7 @@ To update one, build, deploy, then Upload in the Mods window and pick the **exis
 | `WORKSHOP_DESCRIPTIONS_SPLIT.md` | Text for the separate mods and the Collection |
 | `FEASIBILITY_AND_ARCHITECTURE.md` | What is and is not possible, and why |
 
-Deploying needs only PowerShell. Building and validating also need the .NET 8 SDK or newer, .NET Framework 4.8 and the installed game. The tools load the game's own DLLs at run time; no game code or data is copied into `mod/` apart from the built-in values of the 34 rows that must be written whole.
+Deploying needs only PowerShell. Building and validating also need the .NET 8 SDK or newer, .NET Framework 4.8 and the installed game. The tools load the game's own DLLs at run time; no game code or data is copied into `mod/` apart from the built-in values of the 46 rows that must be written whole.
 
 ## Modules
 
@@ -44,7 +44,7 @@ Deploying needs only PowerShell. Building and validating also need the .NET 8 SD
 | `instant_build` | on | Build times to 1 minute, quick deconstruction, crating, rubble | Nothing |
 | `free_building` | on | All costs to 0 | Sites placed while on stay free |
 | `fast_economy` | on | Crafting, harvesting, farming, shipments | Larger remaining contents in pumps, tanks and new terrain objects; planted crops keep their yield |
-| `big_storage` | on | Stacks 5x, carrying 10x | Piles created while on keep the larger capacity |
+| `big_storage` | on | Carrying 10x (5x stacks paused, see below) | Piles created while on keep the larger capacity |
 | `no_degradation` | on | Goods spoil about 60x slower outside, not at all on a roofed floor | Nothing |
 | `super_crew` | on | Crew skill modifiers, morale, recovery, faster servicing | A bleeding timer set while on |
 | `super_aircraft` | on | Free orders, no fuel use, no landing accidents, top stats | Extra aircraft and victory points |
@@ -56,6 +56,15 @@ Deploying needs only PowerShell. Building and validating also need the .NET 8 SD
 
 A module changes only its own cells. The build stops if two modules set the same one.
 
+## Paused during the War Effort vote (until 17 February 2027)
+
+The game's community vote counts shipped stacks, and it does not block modded saves. So that the mods do not skew it, version 1.1.0 leaves these at the game's values:
+
+- `big_storage`: `ResourceData` `Stack Limit` (was 5x)
+- `super_aircraft`: `VehicleData` `Transport Capacity` (was 80-100)
+
+Version 1.0.0 in the Git history has the old values. Restore them after the vote.
+
 ## Deliberately not changed
 
 - **Crew maximum health.** The game recalculates it when endurance rises, so after removal an injured person could drop to zero health.
@@ -66,7 +75,7 @@ A module changes only its own cells. The build stops if two modules set the same
 
 ## License
 
-MIT, see [LICENSE](LICENSE). It covers this repository's own code, data files, docs and images only. It does not cover Ground of Aces, its code, art or data (including the built-in values of the 34 rows mentioned above), which belong to Blindflug Studios, nor the .NET, Steam or other tools used to build or run it.
+MIT, see [LICENSE](LICENSE). It covers this repository's own code, data files, docs and images only. It does not cover Ground of Aces, its code, art or data (including the built-in values of the 46 rows mentioned above), which belong to Blindflug Studios, nor the .NET, Steam or other tools used to build or run it.
 
 ## Author
 

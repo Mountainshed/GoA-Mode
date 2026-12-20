@@ -17,7 +17,7 @@ Switches take effect when you load a save, not while playing.
 [*][b]Instant Building[/b] - construction takes 1 minute of work. Use it if you like planning a base but not waiting for it. Resources and workers are still needed.
 [*][b]Free Building[/b] - no resource costs. Use it for creative building. Build times stay normal, and sites placed earlier keep their old costs.
 [*][b]Fast Economy[/b] - 1 minute crafting and harvesting, 1 of each input, 5x output, crops in a day, 3x shipments. Use it if you want supply lines without the grind.
-[*][b]Big Storage[/b] - 5x stacks and 10x carrying. Use it to cut hauling and storage space. Only new piles get the bigger size.
+[*][b]Big Storage[/b] - 10x carrying. Use it to cut hauling. 5x stacks are paused during the War Effort vote and return after 17 February 2027.
 [*][b]No Degradation[/b] - goods do not spoil on a floor under a roof, and spoil about 60x slower in the open. Use it to stockpile. Build floors and roofs to get the most from it.
 [*][b]Super Crew[/b] - no morale or energy loss from work, war or raids, faster walking, fast recovery, faster aircraft maintenance, rearming and painting. Use it if managing moods and injuries is not your thing.
 [*][b]Super Aircraft[/b] - free orders, no fuel use, no landing accidents, top mission stats. Use it to grow your squadron without saving up points. Runway tiers and DLC still apply. Missions already offered keep their old fuel need.
@@ -48,9 +48,10 @@ Switches take effect when you load a save, not while playing.
 
 [h2]Known limits[/h2]
 [list]
+[*]War Effort vote: please send shipments only from saves without cheats or mods, so the community vote stays fair.
 [*]Aircraft repair and refuelling times, training times and a few others are locked by the game.
 [*]Aircraft parked in the open still lose integrity. Park them under a roof or use set_airplane_integrity 100.
-[*]Made for game version 0.14.
+[*]Made for game versions 0.14 and 0.15.
 [/list]
 
 [h2]Removing them[/h2]

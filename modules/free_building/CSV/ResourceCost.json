@@ -217,6 +217,12 @@
     {"Command":"Replace","Id":"OerlikonGun","Cells":{"MilitaryConstruction":"0"}},
     {"Command":"Replace","Id":"ControlTowerMetal","Cells":{"Metal":"0","Planks":"0","Machinery":"0"}},
     {"Command":"Replace","Id":"ControlTowerBrick","Cells":{"Metal":"0","Bricks":"0","MilitaryConstruction":"0"}},
-    {"Command":"Replace","Id":"ControlTowerConcrete","Cells":{"Metal":"0","Cement":"0","MilitaryConstruction":"0"}}
+    {"Command":"Replace","Id":"ControlTowerConcrete","Cells":{"Metal":"0","Cement":"0","MilitaryConstruction":"0"}},
+    {"Command":"Replace","Id":"WarEffortFlagpole","Cells":{"Metal":"0","Cement":"0"}},
+    {"Command":"Replace","Id":"LampWallOutside","Cells":{"Metal":"0","Planks":"0","Electronics":"0"}},
+    {"Command":"Replace","Id":"LampWallInside","Cells":{"Metal":"0","Planks":"0","Electronics":"0"}},
+    {"Command":"Replace","Id":"LampFloor","Cells":{"Metal":"0","Planks":"0","Electronics":"0"}},
+    {"Command":"Replace","Id":"LampTable","Cells":{"Metal":"0","Planks":"0","Electronics":"0"}},
+    {"Command":"Replace","Id":"LampRepair","Cells":{"Metal":"0","Planks":"0","Electronics":"0"}}
   ]
 }

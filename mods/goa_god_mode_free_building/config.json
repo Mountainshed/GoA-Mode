@@ -2,9 +2,10 @@
   "Id": "goa_god_mode_free_building",
   "Name": "God Mode: Free Building",
   "Author": "Tarkan Rider",
-  "Version": "1.0.0",
+  "Version": "1.1.0",
   "SupportedGameVersions": [
-    "0.14"
+    "0.14",
+    "0.15"
   ],
   "LoadOrder": 210
 }

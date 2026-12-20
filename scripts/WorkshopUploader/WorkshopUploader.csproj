@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RollForward>Major</RollForward>
+    <!-- Ground of Aces install; override with -p:GameDir=... -->
+    <GameDir Condition="'$(GameDir)' == ''">D:\SteamLibrary\steamapps\common\Ground of Aces</GameDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Facepunch.Steamworks.Win64">
+      <HintPath>$(GameDir)\GroundOfAces_Data\Managed\Facepunch.Steamworks.Win64.dll</HintPath>
+    </Reference>
+    <None Include="$(GameDir)\GroundOfAces_Data\Plugins\x86_64\steam_api64.dll" CopyToOutputDirectory="PreserveNewest" Link="steam_api64.dll" Condition="Exists('$(GameDir)\GroundOfAces_Data\Plugins\x86_64\steam_api64.dll')" />
+    <None Include="$(GameDir)\GroundOfAces_Data\Managed\steam_api64.dll" CopyToOutputDirectory="PreserveNewest" Link="steam_api64.dll" Condition="!Exists('$(GameDir)\GroundOfAces_Data\Plugins\x86_64\steam_api64.dll')" />
+  </ItemGroup>
+</Project>

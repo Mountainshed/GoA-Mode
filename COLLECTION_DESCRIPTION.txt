@@ -15,7 +15,7 @@ Switches take effect when you load a save, not while playing.
 [h2]What each mod does and when to use it[/h2]
 [list]
 [*][b]Instant Building[/b] - construction takes 1 minute of work. Use it if you like planning a base but not waiting for it. Resources and workers are still needed.
-[*][b]Free Building[/b] - no resource costs. Use it for creative building. Build times stay normal, and sites placed earlier keep their old costs.
+[*][b]Free Building[/b] - buildings are free, and objects cost 1 material. Use it for creative building. Build times stay normal, and sites placed earlier keep their old costs.
 [*][b]Fast Economy[/b] - 1 minute crafting and harvesting, 1 of each input, 5x output, crops in a day, 3x shipments. Use it if you want supply lines without the grind.
 [*][b]Big Storage[/b] - 10x carrying. Use it to cut hauling. 5x stacks are paused during the War Effort vote and return after 17 February 2027.
 [*][b]No Degradation[/b] - goods do not spoil on a floor under a roof, and spoil about 60x slower in the open. Use it to stockpile. Build floors and roofs to get the most from it.

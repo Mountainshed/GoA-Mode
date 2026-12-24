@@ -1,6 +1,6 @@
 # Workshop page text
 
-Published on 2026-11-23; this text went live with update 1.1.0 on 2026-12-20: https://steamcommunity.com/sharedfiles/filedetails/?id=3845024369
+Published on 2026-11-23; the last text to go live was for update 1.1.0 on 2026-12-20; the 1.1.1 changes below are not on the page yet: https://steamcommunity.com/sharedfiles/filedetails/?id=3845024369
 
 The game sends no description when you upload. Updates to the existing items go through `scripts/WorkshopUploader` (Steam running and signed in): `check` verifies owner and titles, `upload` sends only the files and a change note, `getdesc`/`setdesc` save and send the descriptions. Save the live text with `getdesc` first so edits made on the page are not lost. It describes the default module set; edit it if you switch modules.
 
@@ -13,7 +13,7 @@ A pure Steam Workshop mod. No mod loader, no plugins, no extra downloads: press 
 [h2]What it does[/h2]
 [list]
 [*][b]Instant building[/b] - every building, prop, parking spot and airstrip surface takes 1 minute of work. Someone still has to walk there.
-[*][b]Free building[/b] - no resource costs.
+[*][b]Free building[/b] - walls, floors, roofs, doors, windows, parking spots and airstrip surfaces are free. Furniture, workbenches, guns and other objects cost 1 material.
 [*][b]Fast economy[/b] - crafting and harvesting take 1 minute, recipes need 1 of each input and give 5x, crops ripen in a day, shipments are 3x.
 [*][b]Big storage[/b] - carrying is 10x. Bigger stacks are paused during the War Effort vote.
 [*][b]No degradation[/b] - goods do not spoil on a floor under a roof, and spoil about 60x slower in the open.
@@ -47,6 +47,7 @@ Always end add_resource_pile with [b]false[/b]. Endless piles that spoil become 
 [*]Goods under a roof but without a floor spoil at the normal rate, and old perishable piles keep spoiling indoors.
 [*]Trash that was already lying in an open-air storage decays very slowly. New trash decays at about the normal rate.
 [*]Building sites placed before you subscribed keep their old costs.
+[*]Objects cost 1 material because the game packs them in a crate for delivery or moving, and deletes empty crates. If a moved object got stuck as an unfinished site before version 1.1.1, cancel it and build it again.
 [/list]
 
 [h2]Compatibility[/h2]

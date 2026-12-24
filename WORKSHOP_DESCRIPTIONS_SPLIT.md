@@ -64,7 +64,8 @@ One feature of God Mode as its own mod, with its own switch in Main Menu -> Mods
 
 [h2]What it does[/h2]
 [list]
-[*][b]Free building[/b] - no resource costs for buildings, props, parking spots and airstrip surfaces.
+[*][b]Free building[/b] - walls, floors, roofs, doors, windows, parking spots and airstrip surfaces are free.
+[*][b]Objects cost 1 material[/b] - furniture, workbenches, guns and everything else you can move.
 [*][b]Build times stay normal[/b] - pair it with Instant Building for both.
 [/list]
 
@@ -81,6 +82,7 @@ For a full list go to: https://blindflugstudios.github.io/goa-modkit/latest/basi
 [list]
 [*]War Effort vote: please send shipments only from saves without cheats or mods, so the community vote stays fair.
 [*]Building sites placed before you subscribed keep their old costs.
+[*]Objects cost 1 material because the game packs them in a crate for delivery or moving, and deletes empty crates. If a moved object got stuck as an unfinished site before version 1.1.1, cancel it and build it again.
 [*]Deconstructing gives little or nothing back while this is on.
 [*]Switching it on or off takes effect when you next load a save.
 [*]Do not use it together with God Mode All In One, which already includes it.
@@ -93,7 +95,7 @@ Made for game versions 0.14 and 0.15. Uses table commands that change single val
 [list]
 [*]Back up your saves before adding any mod.
 [*]To remove it: undo any console cheats, save, then switch the mod off in Main Menu -> Mods, or unsubscribe.
-[*]Costs go back to normal on the next load. Sites placed while it was on stay free.
+[*]Costs go back to normal on the next load. Sites placed while it was on keep their low cost.
 [/list]
 ```
 

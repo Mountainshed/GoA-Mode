@@ -42,7 +42,7 @@ Deploying needs only PowerShell. Building and validating also need the .NET 8 SD
 | Module | Default | Changes | Left in the save after removal |
 |---|---|---|---|
 | `instant_build` | on | Build times to 1 minute, quick deconstruction, crating, rubble | Nothing |
-| `free_building` | on | All costs to 0 | Sites placed while on stay free |
+| `free_building` | on | Building costs to 0; anything delivered or movable costs 1, because the game deletes the crate of an object that costs nothing | Sites placed while on keep their low cost |
 | `fast_economy` | on | Crafting, harvesting, farming, shipments | Larger remaining contents in pumps, tanks and new terrain objects; planted crops keep their yield |
 | `big_storage` | on | Carrying 10x (5x stacks paused, see below) | Piles created while on keep the larger capacity |
 | `no_degradation` | on | Goods spoil about 60x slower outside, not at all on a roofed floor | Nothing |

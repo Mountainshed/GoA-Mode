@@ -68,32 +68,58 @@ static class Program
         var costs = game.Table("ResourceCost");
         rows = new SortedRows();
         foreach (var id in costs.Ids)
+        {
+            var keep = KeptMaterial(game, id);
             foreach (var h in costs.Headers)
-                if (int.TryParse(costs.First(id, h), out var c) && c > 0) rows.Set(id, h, Delivered(game, id) ? "1" : "0");
+                if (int.TryParse(costs.First(id, h), out var c) && c > 0) rows.Set(id, h, h == keep ? "1" : "0");
+        }
         WriteCommands(Path.Combine(project, "modules", "free_building", "CSV", "ResourceCost.json"), rows);
         return 0;
     }
 
-    // Objects HQ delivers arrive in a crate that holds their build cost, and the game deletes a crate that holds nothing.
-    // So these keep a cost of 1, which the crate itself pays when the object is placed.
+    // Objects that HQ delivers or that the player moves travel in a crate holding their build cost, and the game deletes a
+    // crate that holds nothing. The delivery is then lost, and a moved object stays an unfinished site forever.
+    // So these keep a cost of 1 of one material. The crate itself pays it when the object is placed again.
+    static bool NeedsCrate(Game game, string id) => Delivered(game, id) || Movable(game, id);
+
     static bool Delivered(Game game, string id)
     {
         var t = game.Table("ShipmentData");
         return t.Has(id) && t.First(id, "Shipment Type") == "Prop";
     }
 
+    // Placed on tile edges; the game's move tool refuses these. WoodenFenceSturdy is one too now, but older saves hold movable ones.
+    static readonly HashSet<string> EdgePieces = new() { "MetalFenceEdge", "WoodenFenceSturdyEdge" };
+
+    // The move tool takes every prop, workbench and training object. Walls, floors, roofs, doors, windows, ground surfaces
+    // and parking spots are not such objects, and DestroyedObject is rubble.
+    static bool Movable(Game game, string id) =>
+        game.Table("BuildingComponents").Has(id) && !EdgePieces.Contains(id) && id != "DestroyedObject"
+        && !Regex.IsMatch(id, "^(wall|door|bigdoor|floor|roof|window)_|^Parking");
+
+    // Basic materials first, so a moved or placed object never asks for something rare when it also uses something common.
+    static readonly string[] CommonFirst = { "Planks", "Wood", "Stone", "Metal", "Tarp", "Cement", "Bricks", "Sandbags" };
+
+    static string KeptMaterial(Game game, string id)
+    {
+        if (!NeedsCrate(game, id)) return null;
+        var costs = game.Table("ResourceCost");
+        // The game skips the first cost column, so it cannot fill a crate.
+        var used = costs.Headers.Skip(1).Where(h => int.TryParse(costs.First(id, h), out var c) && c > 0).ToList();
+        return CommonFirst.FirstOrDefault(used.Contains) ?? used.FirstOrDefault();
+    }
+
     static void CheckCrates(string label, Game game, List<string> problems)
     {
         var costs = game.Table("ResourceCost");
-        int count = 0;
-        foreach (var id in game.Table("ShipmentData").Ids.Where(x => Delivered(game, x)))
+        int delivered = 0, movable = 0;
+        foreach (var id in game.Table("ShipmentData").Ids.Concat(costs.Ids).Distinct().Where(x => NeedsCrate(game, x)))
         {
-            count++;
-            // The game skips the first cost column, so it cannot fill a crate.
+            if (Delivered(game, id)) delivered++; else movable++;
             if (!costs.Has(id) || !costs.Headers.Skip(1).Any(h => int.TryParse(costs.First(id, h), out var n) && n > 0))
-                problems.Add($"{label}: '{id}' costs nothing, so the game would delete its delivery crate");
+                problems.Add($"{label}: '{id}' costs nothing, so the game would delete its crate when it is delivered or moved");
         }
-        if (count == 0) problems.Add($"{label}: no delivered objects found; the game's ShipmentData has changed");
+        if (delivered == 0 || movable == 0) problems.Add($"{label}: no delivered or movable objects found; the game's tables have changed");
     }
 
     static void WriteCommands(string path, SortedRows rows)
@@ -483,7 +509,7 @@ static class Program
             var t = game.Table("ResourceCost");
             foreach (var id in t.Ids)
                 foreach (var h in t.Headers)
-                    if (int.TryParse(t.First(id, h), out var n) && n > (Delivered(game, id) ? 1 : 0)) problems.Add($"free_building misses '{id}' {h}: run build.ps1 -Regenerate");
+                    if (int.TryParse(t.First(id, h), out var n) && n > (h == KeptMaterial(game, id) ? 1 : 0)) problems.Add($"free_building misses '{id}' {h}: run build.ps1 -Regenerate");
         }
     }
 

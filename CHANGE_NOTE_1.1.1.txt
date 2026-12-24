@@ -1,0 +1,5 @@
+1.1.1
+- Fixed: AA guns and other objects ordered from HQ no longer disappear on delivery.
+- Fixed: moved furniture, workbenches and other objects no longer get stuck as unfinished sites.
+- Because of this, objects you can move now cost 1 material instead of 0. Walls, floors, roofs, doors, windows, parking spots and airstrip surfaces are still free.
+- Guns that already disappeared need to be ordered again. For an object that is already stuck, cancel it and build it again.

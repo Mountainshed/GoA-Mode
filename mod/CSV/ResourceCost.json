@@ -150,9 +150,9 @@
     {"Command":"Replace","Id":"WaterTower","Cells":{"Metal":"0","Bricks":"0","Cement":"0"}},
     {"Command":"Replace","Id":"SmallFuelTank","Cells":{"Metal":"0","Cement":"0"}},
     {"Command":"Replace","Id":"KickstarterBackerMonument","Cells":{"Stone":"0","Metal":"0"}},
-    {"Command":"Replace","Id":"Bofors40mm","Cells":{"MilitaryConstruction":"0"}},
-    {"Command":"Replace","Id":"Searchlight","Cells":{"MilitaryConstruction":"0"}},
-    {"Command":"Replace","Id":"Lookout","Cells":{"MilitaryConstruction":"0"}},
+    {"Command":"Replace","Id":"Bofors40mm","Cells":{"MilitaryConstruction":"1"}},
+    {"Command":"Replace","Id":"Searchlight","Cells":{"MilitaryConstruction":"1"}},
+    {"Command":"Replace","Id":"Lookout","Cells":{"MilitaryConstruction":"1"}},
     {"Command":"Replace","Id":"wall_wood","Cells":{"Planks":"0"}},
     {"Command":"Replace","Id":"door_wood","Cells":{"Planks":"0"}},
     {"Command":"Replace","Id":"floor_wood","Cells":{"Planks":"0"}},
@@ -197,8 +197,8 @@
     {"Command":"Replace","Id":"FlyingSimpleWoodenConstruction","Cells":{"Metal":"0","Planks":"0","Machinery":"0"}},
     {"Command":"Replace","Id":"NavigationSimpleBoard","Cells":{"Planks":"0","Intel":"0"}},
     {"Command":"Replace","Id":"ShootingSimpleTargetRange","Cells":{"Sandbags":"0","Planks":"0","GunAmmo":"0"}},
-    {"Command":"Replace","Id":"BombingAdvancedSimulator","Cells":{"MilitaryConstruction":"0"}},
-    {"Command":"Replace","Id":"EnduranceAdvancedBikeExerciser","Cells":{"MilitaryConstruction":"0"}},
-    {"Command":"Replace","Id":"EngineeringAdvancedEngine","Cells":{"MilitaryConstruction":"0"}}
+    {"Command":"Replace","Id":"BombingAdvancedSimulator","Cells":{"MilitaryConstruction":"1"}},
+    {"Command":"Replace","Id":"EnduranceAdvancedBikeExerciser","Cells":{"MilitaryConstruction":"1"}},
+    {"Command":"Replace","Id":"EngineeringAdvancedEngine","Cells":{"MilitaryConstruction":"1"}}
   ]
 }

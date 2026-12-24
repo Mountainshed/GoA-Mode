@@ -1,7 +1,7 @@
 {
   "idPrefix": "goa_god_mode_",
   "author": "Tarkan Rider",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "supportedGameVersions": [
     "0.14",
     "0.15"

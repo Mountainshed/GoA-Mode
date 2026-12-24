@@ -2,8 +2,8 @@ ID,Dimensions,Build Time,Health,Associated Task,Users Limit,Is Wall Deco,Is Floo
 LampRepair,1x1x1,1,5,None,0,FALSE,FALSE,FALSE,None
 LampTable,1x1x1,1,5,None,0,FALSE,FALSE,FALSE,None
 LampFloor,1x1x1,1,5,None,0,FALSE,FALSE,FALSE,None
-LampWallInside,1x1x1,1,5,None,0,TRUE,FALSE,FALSE,Indoors
-LampWallOutside,1x1x1,1,5,None,0,TRUE,FALSE,FALSE,Outdoors
+LampWallInside,1x1x1,1,5,None,0,TRUE,FALSE,FALSE,None
+LampWallOutside,1x1x1,1,5,None,0,TRUE,FALSE,FALSE,None
 WarEffortFlagpole,2x2x2,1,1,None,0,FALSE,FALSE,TRUE,Outdoors
 KickstarterCustomMonument,2x2x2,1,20,SaluteTheFlag,2,FALSE,FALSE,TRUE,Outdoors
 KickstarterBackerMonument,2x2x2,1,20,SaluteTheFlag,2,FALSE,FALSE,TRUE,Outdoors

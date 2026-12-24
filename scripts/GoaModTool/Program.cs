@@ -69,9 +69,31 @@ static class Program
         rows = new SortedRows();
         foreach (var id in costs.Ids)
             foreach (var h in costs.Headers)
-                if (int.TryParse(costs.First(id, h), out var c) && c > 0) rows.Set(id, h, "0");
+                if (int.TryParse(costs.First(id, h), out var c) && c > 0) rows.Set(id, h, Delivered(game, id) ? "1" : "0");
         WriteCommands(Path.Combine(project, "modules", "free_building", "CSV", "ResourceCost.json"), rows);
         return 0;
+    }
+
+    // Objects HQ delivers arrive in a crate that holds their build cost, and the game deletes a crate that holds nothing.
+    // So these keep a cost of 1, which the crate itself pays when the object is placed.
+    static bool Delivered(Game game, string id)
+    {
+        var t = game.Table("ShipmentData");
+        return t.Has(id) && t.First(id, "Shipment Type") == "Prop";
+    }
+
+    static void CheckCrates(string label, Game game, List<string> problems)
+    {
+        var costs = game.Table("ResourceCost");
+        int count = 0;
+        foreach (var id in game.Table("ShipmentData").Ids.Where(x => Delivered(game, x)))
+        {
+            count++;
+            // The game skips the first cost column, so it cannot fill a crate.
+            if (!costs.Has(id) || !costs.Headers.Skip(1).Any(h => int.TryParse(costs.First(id, h), out var n) && n > 0))
+                problems.Add($"{label}: '{id}' costs nothing, so the game would delete its delivery crate");
+        }
+        if (count == 0) problems.Add($"{label}: no delivered objects found; the game's ShipmentData has changed");
     }
 
     static void WriteCommands(string path, SortedRows rows)
@@ -221,6 +243,7 @@ static class Program
         int cellsChecked = 0;
         int applied = ApplyMod(game, mod, problems, ref cellsChecked);
         Coverage(project, game, problems);
+        CheckCrates("all-in-one", game, problems);
 
         Console.WriteLine($"Tables: {applied} rows accepted by the game's own table editor, {cellsChecked} cells read back");
         if (problems.Count == 0) { Console.WriteLine("VALIDATION PASSED"); return 0; }
@@ -294,7 +317,9 @@ static class Program
             var before = problems.Count;
             CheckManifest(d.Value, problems);
             CheckLayout(d.Value, problems);
-            int rows = ApplyMod(new Game(install), d.Value, problems, ref cells);
+            var alone = new Game(install);
+            int rows = ApplyMod(alone, d.Value, problems, ref cells);
+            CheckCrates(d.Key, alone, problems);
             if (rows == 0 && !Directory.Exists(Path.Combine(d.Value, "Missions"))) problems.Add($"{d.Key}: the mod does nothing");
             if (problems.Count > before) problems.Add($"{d.Key}: fails alone");
         }
@@ -458,7 +483,7 @@ static class Program
             var t = game.Table("ResourceCost");
             foreach (var id in t.Ids)
                 foreach (var h in t.Headers)
-                    if (int.TryParse(t.First(id, h), out var n) && n > 0) problems.Add($"free_building misses '{id}' {h}: run build.ps1 -Regenerate");
+                    if (int.TryParse(t.First(id, h), out var n) && n > (Delivered(game, id) ? 1 : 0)) problems.Add($"free_building misses '{id}' {h}: run build.ps1 -Regenerate");
         }
     }
 

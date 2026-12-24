@@ -1,6 +1,6 @@
 # Workshop page text
 
-Published on 2026-11-23; the last text to go live was for update 1.1.0 on 2026-12-20; the 1.1.1 changes below are not on the page yet: https://steamcommunity.com/sharedfiles/filedetails/?id=3845024369
+Published on 2026-11-23; this text went live with update 1.1.1 on 2026-12-24: https://steamcommunity.com/sharedfiles/filedetails/?id=3845024369
 
 The game sends no description when you upload. Updates to the existing items go through `scripts/WorkshopUploader` (Steam running and signed in): `check` verifies owner and titles, `upload` sends only the files and a change note, `getdesc`/`setdesc` save and send the descriptions. Save the live text with `getdesc` first so edits made on the page are not lost. It describes the default module set; edit it if you switch modules.
 
